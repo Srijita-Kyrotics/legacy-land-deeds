@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment / secrets
+.env
+
+# Node
+node_modules/
+
+# Generated outputs
+output/
+enhanced_images/
+ocr_original/
+ocr_enhanced/
+ocr_variant*/
+ground_truth/
+layout_analysis/
+layout_benchmark/
+layout_evaluation/
+table_analysis/
+ocr_benchmark_texts/
+Birbhum-ocr-output-gemini/
+Birbhum-ocr-output/
+Malda-ocr-output-gemini/
+Print_North 24 - OCR Output/
+Print_North 24 - Preprocessed/
+Print_North 24/
+Readable_Malda/
+Birbhum/
+
+# CSV reports (regenerated on demand)
+*.csv
+
+# Gemini batch scripts / test files
+batch-ocr*.js
+ocr-test.js
+test.js
+
+# Large generated images
+*.png
+
+# Zip archives
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
